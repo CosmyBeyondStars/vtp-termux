@@ -1,0 +1,36 @@
+diff --git a/libaeroshellutils/sddm.cpp b/libaeroshellutils/sddm.cpp
+index 4c27f54..69c92d2 100755
+--- a/libaeroshellutils/sddm.cpp
++++ b/libaeroshellutils/sddm.cpp
+@@ -11,7 +11,7 @@
+ 
+ #include <KConfigGroup>
+ 
+-static const QString s_cfgPath{"/etc/sddm.conf.d/kde_settings.conf"};
++static const QString s_cfgPath{"/data/data/com.termux/files/usr/etc/sddm.conf.d/kde_settings.conf"};
+ 
+ SDDM::SDDM(QObject *parent)
+     : QObject(parent)
+diff --git a/scripts/install_fonts_arch.sh b/scripts/install_fonts_arch.sh
+index 660943b..f0ca0d4 100644
+--- a/scripts/install_fonts_arch.sh
++++ b/scripts/install_fonts_arch.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ LACKS_DEPS=
+ if [[ -z "$(command -v 7z)" ]]; then
+@@ -27,9 +27,9 @@ if [ -z $1 ]; then
+ fi
+ 
+ ISO_PATH=$(realpath $1)
+-rm -rf /tmp/win7fonts
+-mkdir -p /tmp/win7fonts
+-cd /tmp/win7fonts
++rm -rf /data/data/com.termux/files/usr/tmp/win7fonts
++mkdir -p /data/data/com.termux/files/usr/tmp/win7fonts
++cd /data/data/com.termux/files/usr/tmp/win7fonts
+ 
+ echo "Extracting install.wim..."
+ 7z x $ISO_PATH sources/install.wim

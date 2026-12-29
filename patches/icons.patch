@@ -1,0 +1,58 @@
+diff --git a/Windows Vista Aero/status/32/symlinks.sh b/Windows Vista Aero/status/32/symlinks.sh
+index 9547946..49afa7f 100644
+--- a/Windows Vista Aero/status/32/symlinks.sh	
++++ b/Windows Vista Aero/status/32/symlinks.sh	
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ ln -s network-offline.png network-disconnect.png
+ 
+ ln -s network-wireless-disconnected.png network-wired-available.png
+diff --git a/Windows Vista Aero/status/fix_weather.sh b/Windows Vista Aero/status/fix_weather.sh
+index 194d924..e84bf62 100644
+--- a/Windows Vista Aero/status/fix_weather.sh	
++++ b/Windows Vista Aero/status/fix_weather.sh	
+@@ -1,3 +1,3 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ mv stock_weather-few-clouds.png weather-clouds.png
+ ln -s weather-clouds.png weather-clouds-symbolic.png
+diff --git a/Windows Vista Aero/status/icons.sh b/Windows Vista Aero/status/icons.sh
+index e73363b..139bf40 100644
+--- a/Windows Vista Aero/status/icons.sh	
++++ b/Windows Vista Aero/status/icons.sh	
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ ln -s network-wireless-0-flyout.png network-wireless-0-locked-flyout.png
+ ln -s network-wireless-20-flyout.png network-wireless-20-locked-flyout.png
+diff --git a/Windows Vista Aero/status/replace-bat-no-del.sh b/Windows Vista Aero/status/replace-bat-no-del.sh
+index a18af8d..230f4f6 100644
+--- a/Windows Vista Aero/status/replace-bat-no-del.sh	
++++ b/Windows Vista Aero/status/replace-bat-no-del.sh	
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ cd $1
+ ln -s battery-010.png battery-caution.png
+ ln -s battery-010-charging.png battery-caution-charging.png
+diff --git a/Windows Vista Aero/status/replace-bat.sh b/Windows Vista Aero/status/replace-bat.sh
+index 581cca1..d13e610 100644
+--- a/Windows Vista Aero/status/replace-bat.sh	
++++ b/Windows Vista Aero/status/replace-bat.sh	
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ cd $1
+ rm battery-caution.png && ln -s battery-010.png battery-caution.png
+ rm battery-caution-charging.png && ln -s battery-010-charging.png battery-caution-charging.png
+diff --git a/Windows Vista Aero/status/symbolize-weather.sh b/Windows Vista Aero/status/symbolize-weather.sh
+index d4d6872..2080972 100644
+--- a/Windows Vista Aero/status/symbolize-weather.sh	
++++ b/Windows Vista Aero/status/symbolize-weather.sh	
+@@ -1,3 +1,3 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ for icon in weather*.png; do ln -s $icon ${icon%.*}-symbolic.png; done

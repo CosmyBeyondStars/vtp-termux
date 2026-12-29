@@ -1,15 +1,7 @@
-#!/bin/bash
+#!/data/data/com.termux/files/usr/bin/bash
 CUR_DIR=$(pwd)
 QDBUS_BIN="qdbus6"
 
-SU_CMD=sudo
-if [[ -z "$(command -v $SU_CMD)" ]]; then
-    SU_CMD=doas
-    if [[ -z "$(command -v $SU_CMD)" ]]; then
-        echo "Neither sudo or doas were detected on the system."
-        exit
-    fi
-fi
 # Sanity check to see if the proper tools are installed.
 if [[ -z "$(command -v kpackagetool6)" ]]; then
     echo "kpackagetool6 not found. Stopping."
@@ -79,7 +71,7 @@ function uninstall_cmake_component {
         if [ -f "build.ninja" ]; then
             BUILD_TOOL=ninja
         fi
-        $SU_CMD $BUILD_TOOL uninstall
+        $BUILD_TOOL uninstall
         echo -e "Done."
         cd "$CUR_DIR"
     fi
@@ -109,7 +101,7 @@ function uninstall_plasmoid {
         return
     fi
     if [[ $PLASMOID == 'io.gitgud.catpswin56.systemtray' ]]; then
-        pkexec kpackagetool6 -t "Plasma/Applet" -g -r "$1"
+        kpackagetool6 -t "Plasma/Applet" -g -r "$1"
     else
         kpackagetool6 -t "Plasma/Applet" -r "$1"
     fi
@@ -233,44 +225,41 @@ if [ ! -z "$(grep -rni "vistathemeplasma" "$BRANDING_DIR/kcm-about-distrorc")" ]
     rm "$BRANDING_DIR/kcminfo.png"
 fi
 
-CURSOR_DIR="/usr/share/icons/aero-drop"
+CURSOR_DIR="/data/data/com.termux/files/usr/share/icons/aero-drop"
 uninstall_prompt "Cursor theme (requires admin privileges)" "$CURSOR_DIR"
 if [ "$?" == 1 ]; then
     echo "Uninstalling cursor theme..."
-    pkexec rm -r "$CURSOR_DIR"
+    rm -r "$CURSOR_DIR"
     echo "Done."
 fi
 
-SDDM_DIR="/usr/share/sddm/themes/sddm-theme-mod"
+SDDM_DIR="/data/data/com.termux/files/usr/share/sddm/themes/sddm-theme-mod"
 uninstall_prompt "SDDM theme (requires admin privileges)" "$SDDM_DIR"
 if [ "$?" == 1 ]; then
     echo "Uninstalling SDDM theme..."
-    pkexec rm -r "$SDDM_DIR"
+    rm -r "$SDDM_DIR"
     echo "Done."
 fi
 
-SMOD_DIR="/usr/share/smod"
+SMOD_DIR="/data/data/com.termux/files/usr/share/smod"
 uninstall_prompt "SMOD files (requires admin privileges)" "$SMOD_DIR"
 if [ "$?" == 1 ]; then
     echo "Uninstalling SMOD files..."
-    pkexec rm -r "$SMOD_DIR"
+    rm -r "$SMOD_DIR"
     echo "Done."
 fi
 
-LIBDIR="/usr/lib/x86_64-linux-gnu/"
-if [ ! -d ${LIBDIR} ]; then
-	LIBDIR="/usr/lib64/"
-fi
+LIBDIR="/data/data/com.termux/files/usr/lib/"
 APPLET_DIR="${LIBDIR}qt6/plugins/plasma/applets/"
 uninstall_prompt "Plasma applets (requires admin privileges)" "${APPLET_DIR}/io.gitgud.catpswin56."*
 if [ "$?" == 1 ]; then
     echo "Uninstalling Plasma applet plugins..."
-    pkexec rm -r "${APPLET_DIR}/io.gitgud.catpswin56."*
+     rm -r "${APPLET_DIR}/io.gitgud.catpswin56."*
     echo "Done."
 fi
 
 echo "Uninstalling /opt/aerothemeplasma..."
-pkexec rm -r "/opt/aerothemeplasma"
+ rm -r "/data/data/com.termux/files/usr/opt/aerothemeplasma"
 echo "Done."
 
 

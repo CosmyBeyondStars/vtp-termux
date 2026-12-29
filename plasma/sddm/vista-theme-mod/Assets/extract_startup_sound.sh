@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/data/data/com.termux/files/usr/bin/bash
 
 # Extracts the Windows startup sound WAV file from imageres.dll
 # Takes in a path to imageres.dll

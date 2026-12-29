@@ -30,7 +30,7 @@ Item {
 
         Image {
             anchors.fill: face
-            source: "/usr/share/vistathemeplasma/fallback-picture.png"
+            source: "/data/data/com.termux/files/usr/share/vistathemeplasma/fallback-picture.png"
             visible: face.status === Image.Null || face.status === Image.Error
         }
 

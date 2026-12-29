@@ -9,9 +9,9 @@
 
 #include "effectsmodel.h"
 
-#define SDDM_CONFIG_DIR "/etc/sddm.conf.d"
-#define SDDM_CONFIG_FILE "/etc/sddm.conf"
-#define VISTATHEMEPLASMA_INSTALL_DIR "/usr/share/vistathemeplasma"
+#define SDDM_CONFIG_DIR "/data/data/com.termux/files/usr/etc/sddm.conf.d"
+#define SDDM_CONFIG_FILE "/data/data/com.termux/files/usr/etc/sddm.conf"
+#define VISTATHEMEPLASMA_INSTALL_DIR "/data/data/com.termux/files/usr/share/vistathemeplasma"
 
 class QQuickWindow;
 

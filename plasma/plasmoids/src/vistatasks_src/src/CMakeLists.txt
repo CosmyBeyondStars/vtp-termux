@@ -23,7 +23,7 @@ target_link_libraries(io.gitgud.catpswin56.vistatasks
 
 
 #target_link_libraries(plasma_applet_seventasks KF5::WindowSystem)
-include_directories(/usr/include/Plasma /usr/include/KF6/KConfigCore/ /usr/include/KF6/KConfig/ /usr/include/KF6/KCoreAddons/ /usr/include/PlasmaQuick/)
+include_directories(/data/data/com.termux/files/usr/include/Plasma /data/data/com.termux/files/usr/include/KF6/KConfigCore/ /data/data/com.termux/files/usr/include/KF6/KConfig/ /data/data/com.termux/files/usr/include/KF6/KCoreAddons/ /data/data/com.termux/files/usr/include/PlasmaQuick/)
 
 install(TARGETS io.gitgud.catpswin56.vistatasks DESTINATION ${KDE_INSTALL_PLUGINDIR}/plasma/applets)
 

@@ -1,0 +1,120 @@
+diff --git a/Messages.sh b/Messages.sh
+index 88567f9..e91a339 100644
+--- a/Messages.sh
++++ b/Messages.sh
+@@ -1,4 +1,4 @@
+-#! /bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ 
+ # SPDX-License-Identifier: CC0-1.0
+ # SPDX-FileCopyrightText: none
+diff --git a/effects_cpp/aeroglide/install.sh b/effects_cpp/aeroglide/install.sh
+index 79cb0a2..3bc2b9f 100644
+--- a/effects_cpp/aeroglide/install.sh
++++ b/effects_cpp/aeroglide/install.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ BUILD_DST="build"
+ BUILD_PLATFORM="X11"
+@@ -29,7 +29,7 @@ cd "${BUILD_DST}"
+ 
+ 
+ echo "Building ${BUILD_PLATFORM} effect..."
+-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr $BUILD_PARAM $USE_NINJA
++cmake ../ -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr $BUILD_PARAM $USE_NINJA
+ 
+ $BUILD_COMMAND
+-sudo $BUILD_COMMAND install
++$BUILD_COMMAND install
+diff --git a/effects_cpp/aerosquash/install.sh b/effects_cpp/aerosquash/install.sh
+index 79cb0a2..3bc2b9f 100644
+--- a/effects_cpp/aerosquash/install.sh
++++ b/effects_cpp/aerosquash/install.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ BUILD_DST="build"
+ BUILD_PLATFORM="X11"
+@@ -29,7 +29,7 @@ cd "${BUILD_DST}"
+ 
+ 
+ echo "Building ${BUILD_PLATFORM} effect..."
+-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr $BUILD_PARAM $USE_NINJA
++cmake ../ -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr $BUILD_PARAM $USE_NINJA
+ 
+ $BUILD_COMMAND
+-sudo $BUILD_COMMAND install
++$BUILD_COMMAND install
+diff --git a/effects_cpp/kde-effects-aeroglassblur/install.sh b/effects_cpp/kde-effects-aeroglassblur/install.sh
+index 79cb0a2..3bc2b9f 100644
+--- a/effects_cpp/kde-effects-aeroglassblur/install.sh
++++ b/effects_cpp/kde-effects-aeroglassblur/install.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ BUILD_DST="build"
+ BUILD_PLATFORM="X11"
+@@ -29,7 +29,7 @@ cd "${BUILD_DST}"
+ 
+ 
+ echo "Building ${BUILD_PLATFORM} effect..."
+-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr $BUILD_PARAM $USE_NINJA
++cmake ../ -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr $BUILD_PARAM $USE_NINJA
+ 
+ $BUILD_COMMAND
+-sudo $BUILD_COMMAND install
++$BUILD_COMMAND install
+diff --git a/effects_cpp/kwin-effect-smodsnap-v2/animation/render-animation.sh b/effects_cpp/kwin-effect-smodsnap-v2/animation/render-animation.sh
+index 3b79dfa..1629dab 100755
+--- a/effects_cpp/kwin-effect-smodsnap-v2/animation/render-animation.sh
++++ b/effects_cpp/kwin-effect-smodsnap-v2/animation/render-animation.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ inkscape animation.svg -o animation.png
+ convert animation.png -crop 8x8@ frame%d.png
+ for ((i=63;i>=0;i--)); do mv frame$i.png frame$((i + 1)).png; done
+diff --git a/effects_cpp/kwin-effect-smodsnap-v2/install.sh b/effects_cpp/kwin-effect-smodsnap-v2/install.sh
+index 79cb0a2..3bc2b9f 100644
+--- a/effects_cpp/kwin-effect-smodsnap-v2/install.sh
++++ b/effects_cpp/kwin-effect-smodsnap-v2/install.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ BUILD_DST="build"
+ BUILD_PLATFORM="X11"
+@@ -29,7 +29,7 @@ cd "${BUILD_DST}"
+ 
+ 
+ echo "Building ${BUILD_PLATFORM} effect..."
+-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr $BUILD_PARAM $USE_NINJA
++cmake ../ -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr $BUILD_PARAM $USE_NINJA
+ 
+ $BUILD_COMMAND
+-sudo $BUILD_COMMAND install
++$BUILD_COMMAND install
+diff --git a/effects_cpp/startupfeedback/install.sh b/effects_cpp/startupfeedback/install.sh
+index 79cb0a2..3bc2b9f 100644
+--- a/effects_cpp/startupfeedback/install.sh
++++ b/effects_cpp/startupfeedback/install.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ BUILD_DST="build"
+ BUILD_PLATFORM="X11"
+@@ -29,7 +29,7 @@ cd "${BUILD_DST}"
+ 
+ 
+ echo "Building ${BUILD_PLATFORM} effect..."
+-cmake ../ -DCMAKE_INSTALL_PREFIX=/usr $BUILD_PARAM $USE_NINJA
++cmake ../ -DCMAKE_INSTALL_PREFIX=/data/data/com.termux/files/usr $BUILD_PARAM $USE_NINJA
+ 
+ $BUILD_COMMAND
+-sudo $BUILD_COMMAND install
++$BUILD_COMMAND install

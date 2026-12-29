@@ -1,6 +1,6 @@
-#!/bin/sh
+#!/data/data/com.termux/files/usr/bin/sh
 
-export XDG_CONFIG_DIRS="/etc/xdg/vistathemeplasma:/etc/xdg:$XDG_CONFIG_DIRS"
+export XDG_CONFIG_DIRS="/data/data/com.termux/files/usr/etc/xdg/vistathemeplasma:/data/data/com.termux/files/usr/etc/xdg:$XDG_CONFIG_DIRS"
 export QML_DISABLE_DISTANCEFIELD=$(kreadconfig6 --file vistathemeplasmarc --group General --key qmlDisableDistanceField --default 1)
 export USE_UAC_AGENT=1
 export USE_AEROSHELL_SPLASH=1

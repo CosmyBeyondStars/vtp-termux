@@ -1,5 +1,5 @@
 [Desktop Entry]
-Exec=/usr/bin/vtpootb
+Exec=/data/data/com.termux/files/usr/bin/vtpootb
 Name=VistaThemePlasma OOTB Experience
 Terminal=false
 Type=Application

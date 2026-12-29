@@ -32,7 +32,7 @@ static QSharedPointer<KConfig> openConfig(const QString &filePath)
 ActionReply OotbAuthHelper::apply(const QVariantMap &args)
 {
     Q_UNUSED(args);
-    QString path = QStringLiteral("/usr/share/icons/default/index.theme");
+    QString path = QStringLiteral("/data/data/com.termux/files/usr/share/icons/default/index.theme");
     QString groupName = QStringLiteral("Icon Theme");
     QString cursorTheme = QStringLiteral("vista-aero-drop");
     QSharedPointer<KConfig> cursorConfig = openConfig(path);

@@ -21,7 +21,7 @@ AeroIntensity=69
 AeroSaturation=74
 BasicColorization=true
 MaximizeColorization=true
-TextureLocation=/usr/share/vistathemeplasma/reflection.png
+TextureLocation=/data/data/com.termux/files/usr/share/vistathemeplasma/reflection.png
 
 [org.kde.kdecoration2]
 ButtonsOnLeft=M

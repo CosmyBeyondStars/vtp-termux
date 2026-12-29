@@ -1,24 +1,13 @@
-#!/bin/bash
+#!/data/data/com.termux/files/usr/bin/bash
 
 CUR_DIR=${PWD}
-
-SU_CMD=sudo
-if [[ -z "$(command -v $SU_CMD)" ]]; then
-    SU_CMD=doas
-    if [[ -z "$(command -v $SU_CMD)" ]]; then
-        echo "Neither sudo or doas were detected on the system."
-        exit
-    fi
-fi
 
 BUILD_FILES=(
         "repos/aeroshell-kwin-components/build"
         "repos/aeroshell-workspace/build"
-        "repos/aeroshell-sddm-kcm/build"
         "repos/vistathemeplasma-icons/build"
         "repos/vistathemeplasma-sounds/build"
         "repos/smod/build"
-        "repos/uac-polkit-agent/build"
         "build"
 )
 
@@ -34,7 +23,7 @@ function uninstall_cmake_component {
         if [ -f "build.ninja" ]; then
             BUILD_TOOL=ninja
         fi
-        $SU_CMD $BUILD_TOOL uninstall
+        $BUILD_TOOL uninstall
         echo -e "Done."
         cd "$CUR_DIR"
     fi

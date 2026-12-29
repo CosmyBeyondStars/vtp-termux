@@ -42,8 +42,8 @@ Item {
                 fillMode: Image.PreserveAspectCrop
 
                 onSourceChanged: {
-                    if (source == "file:///usr/share/sddm/faces/.face.icon") {
-                        source = "/usr/share/vistathemeplasma/fallback-picture.png";
+                    if (source == "file:///data/data/com.termux/files/usr/share/sddm/faces/.face.icon") {
+                        source = "/data/data/com.termux/files/usr/share/vistathemeplasma/fallback-picture.png";
                     }
                 }
 

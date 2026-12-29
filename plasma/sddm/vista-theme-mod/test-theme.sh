@@ -1,3 +1,3 @@
-#!/bin/sh
+#!/data/data/com.termux/files/usr/bin/sh
 
 sddm-greeter-qt6 --test-mode --theme ./

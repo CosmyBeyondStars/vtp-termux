@@ -1,0 +1,130 @@
+diff --git a/ExtraDesktop.sh b/ExtraDesktop.sh
+index 0c46ec147..8459902f5 100644
+--- a/ExtraDesktop.sh
++++ b/ExtraDesktop.sh
+@@ -1,4 +1,4 @@
+-#! /bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ #This file outputs in a separate line each file with a .desktop syntax
+ #that needs to be translated but has a non .desktop extension
+ find -name \*.kdevtemplate -print
+diff --git a/autotests/i18ndcheck.sh b/autotests/i18ndcheck.sh
+index 668f90eea..5329f5381 100644
+--- a/autotests/i18ndcheck.sh
++++ b/autotests/i18ndcheck.sh
+@@ -1,4 +1,4 @@
+-#!/bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ 
+ #If this test fails it means you are probably using i18n() in your QML code
+ #This should be replaced by i18nd in order to for i18n to load the correct catalog
+diff --git a/examples/applets/widgetgallery/widgetgallery-tablet b/examples/applets/widgetgallery/widgetgallery-tablet
+index a16aab887..ba27f1c48 100755
+--- a/examples/applets/widgetgallery/widgetgallery-tablet
++++ b/examples/applets/widgetgallery/widgetgallery-tablet
+@@ -1,4 +1,4 @@
+-#!/bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ 
+ export PLASMA_CUSTOM_PREFIX_PATHS=platformcontents/application/generic/:platformcontents/application/tablet/:contents/
+ 
+diff --git a/src/Messages.sh b/src/Messages.sh
+index 2ec5f7aa6..a24f8b255 100644
+--- a/src/Messages.sh
++++ b/src/Messages.sh
+@@ -1,4 +1,4 @@
+-#!/bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ 
+ # Invoke the extractrc script on all .ui, .rc, and .kcfg files in the sources.
+ # The results are stored in a pseudo .cpp file to be picked up by xgettext.
+diff --git a/src/tools/apply-stylesheet.sh b/src/tools/apply-stylesheet.sh
+index 516e5c66b..5d272c05d 100755
+--- a/src/tools/apply-stylesheet.sh
++++ b/src/tools/apply-stylesheet.sh
+@@ -1,4 +1,4 @@
+-#!/bin/bash
++#!/data/data/com.termux/files/usr/bin/bash
+ 
+ PARSED_OPTIONS=$(getopt -n "$0"  -o hf: --long "file:,TextFrom:,TextTo:,BackgroundFrom:,BackgroundTo:,HighlightFrom:,HighlightTo:,ViewTextFrom:,ViewTextTo:,ViewBackgroundFrom:,ViewBackgroundTo:,ViewHoverFrom:,ViewHoverTo:,ViewFocusFrom:,ViewFocusTo:,ButtonTextFrom:,ButtonTextTo:,ButtonBackgroundFrom:,ButtonBackgroundTo:,ButtonHoverFrom:,ButtonHoverTo:,ButtonFocusFrom:,ButtonFocusTo:"  -- "$@")
+ 
+diff --git a/src/tools/currentColorFillFix.sh b/src/tools/currentColorFillFix.sh
+index 80fa2402a..3e9b93b7f 100755
+--- a/src/tools/currentColorFillFix.sh
++++ b/src/tools/currentColorFillFix.sh
+@@ -1,4 +1,4 @@
+-#!/bin/sh
++#!/data/data/com.termux/files/usr/bin/sh
+ 
+ if [ $# -ne 1 ]; 
+     then echo Usage: $0 file.svgz
+@@ -17,7 +17,7 @@ gunzip $file.svg.gz
+ 
+ echo Processing $file
+ 
+-/usr/bin/perl -p -i -e "s/color:#[^;]*;(.*)fill:currentColor/\1fill:currentColor/g" $file.svg
++/data/data/com.termux/files/usr/bin/perl -p -i -e "s/color:#[^;]*;(.*)fill:currentColor/\1fill:currentColor/g" $file.svg
+ 
+ gzip -n $file.svg
+-mv $file.svg.gz $file.svgz
+\ No newline at end of file
++mv $file.svg.gz $file.svgz
+diff --git a/src/tools/inkscape extensions/plasmarename.py b/src/tools/inkscape extensions/plasmarename.py
+index 2a6be3d22..7736e1e26 100644
+--- a/src/tools/inkscape extensions/plasmarename.py	
++++ b/src/tools/inkscape extensions/plasmarename.py	
+@@ -9,7 +9,7 @@ SPDX-License-Identifier: GPL-2.0-or-later
+ 
+ 
+ import sys
+-sys.path.append('/usr/share/inkscape/extensions')
++sys.path.append('/data/data/com.termux/files/usr/share/inkscape/extensions')
+ 
+ import inkex
+ 
+diff --git a/templates/cpp-plasmoid6/Messages.sh b/templates/cpp-plasmoid6/Messages.sh
+index ffce05d49..1327cfc28 100644
+--- a/templates/cpp-plasmoid6/Messages.sh
++++ b/templates/cpp-plasmoid6/Messages.sh
+@@ -1,5 +1,5 @@
+ # SPDX-FileCopyrightText: %{CURRENT_YEAR} %{AUTHOR} <%{EMAIL}>
+ # SPDX-License-Identifier: BSD-2-Clause
+ 
+-#! /usr/bin/env bash
++#!/data/data/com.termux/files/usr/bin/env bash
+ $XGETTEXT `find . -name \*.js -o -name \*.qml -o -name \*.cpp` -o $podir/plasma_applet_org.kde.plasma.%{APPNAMELC}.pot
+diff --git a/templates/plasma6-wallpaper/Messages.sh b/templates/plasma6-wallpaper/Messages.sh
+index 010d49d29..ed54937f2 100644
+--- a/templates/plasma6-wallpaper/Messages.sh
++++ b/templates/plasma6-wallpaper/Messages.sh
+@@ -1,5 +1,5 @@
+ # SPDX-FileCopyrightText: %{CURRENT_YEAR} %{AUTHOR} <%{EMAIL}>
+ # SPDX-License-Identifier: BSD-2-Clause
+ 
+-#! /usr/bin/env bash
++#!/data/data/com.termux/files/usr/bin/env bash
+ $XGETTEXT `find . -name \*.qml` -o $podir/plasma_wallpaper_org.kde.plasma.%{APPNAMELC}.pot
+diff --git a/templates/qml-plasmoid6/Messages.sh b/templates/qml-plasmoid6/Messages.sh
+index 0c0017ef3..2540ad7f9 100644
+--- a/templates/qml-plasmoid6/Messages.sh
++++ b/templates/qml-plasmoid6/Messages.sh
+@@ -1,5 +1,5 @@
+ # SPDX-FileCopyrightText: %{CURRENT_YEAR} %{AUTHOR} <%{EMAIL}>
+ # SPDX-License-Identifier: BSD-2-Clause
+ 
+-#! /usr/bin/env bash
++#!/data/data/com.termux/files/usr/bin/env bash
+ $XGETTEXT `find . -name \*.qml` -o $podir/plasma_applet_org.kde.plasma.%{APPNAMELC}.pot
+diff --git a/tests/tooltip.qml b/tests/tooltip.qml
+index aab251fab..982988a3b 100644
+--- a/tests/tooltip.qml
++++ b/tests/tooltip.qml
+@@ -115,7 +115,7 @@ Rectangle {
+             width: 300
+             height: 50
+ 
+-            image: "/usr/share/icons/oxygen/128x128/devices/multimedia-player.png"
++            image: "/data/data/com.termux/files/usr/share/icons/oxygen/128x128/devices/multimedia-player.png"
+             mainText: "A title"
+             subText: "A subtext"
+ 

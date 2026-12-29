@@ -1,4 +1,3 @@
-add_subdirectory(sddm)
 add_subdirectory(vtpootb)
 add_subdirectory(shells)
 add_subdirectory(plasmoids)
