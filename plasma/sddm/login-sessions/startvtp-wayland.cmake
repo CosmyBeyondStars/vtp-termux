@@ -5,4 +5,4 @@ export QML_DISABLE_DISTANCEFIELD=$(kreadconfig6 --file vistathemeplasmarc --grou
 export USE_UAC_AGENT=1
 export USE_AEROSHELL_SPLASH=1
 export PLASMA_DEFAULT_SHELL=io.gitgud.catpswin56.desktop
-@CMAKE_INSTALL_FULL_LIBEXECDIR@/plasma-dbus-run-session-if-needed ${CMAKE_INSTALL_FULL_BINDIR}/startplasma-wayland
+exec dbus-run-session ${CMAKE_INSTALL_FULL_BINDIR}/startplasma-wayland
